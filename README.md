@@ -2,6 +2,13 @@
 
 SKALA 과정에서 진행한 프론트엔드 과제와 실습 결과물을 정리한 저장소입니다. `personal-portal`은 제출 대상에서 제외하고, Assignment와 Profile Portfolio 두 프로젝트를 중심으로 구성했습니다.
 
+## 김지원의 기여
+
+- 여행지 탐색부터 날짜별 일정과 준비물 편집까지 구현하고, 사용자별 여행 데이터를 Local Storage에 저장했습니다. [여행 일정 관리 화면](https://github.com/xixvivji/SKALA-FRONT/blob/a2a290f44024fb44125a595f1e41ca04184a94d1/assignment/day1/README.md)
+- 개인 포트폴리오에서는 Supabase를 연결해 일상 기록과 방명록을 구현했습니다. 모바일 메뉴와 다크 모드도 함께 구성했습니다. [포트폴리오 구현 기록](https://github.com/xixvivji/SKALA-FRONT/blob/a2a290f44024fb44125a595f1e41ca04184a94d1/practice/profile-portfolio/README.md)
+
+![여행의 발견 메인 화면 · 국내 여행지 탐색](<assignment/day1/docs/images/main.png>)
+
 ## 프로젝트 목록
 
 | 구분 | 프로젝트 | 설명 | 바로가기 |
